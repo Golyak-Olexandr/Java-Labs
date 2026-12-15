@@ -1,6 +1,6 @@
 # Company database lab (PostgreSQL)
 
-A separate PostgreSQL 16 cluster for this lab is initialized in `.pgdata` and uses port `5434`, so it does not touch other project databases. Database `company_db` contains the tables and sample rows from `database/schema.sql`.
+A separate PostgreSQL 16 cluster for this lab is initialized in `.pgdata` and uses port `5434`, so it does not touch other project databases. Database `company_db` contains the tables and sample rows from `database/schema.sql`. The console menu can list employees and tasks, filter employees by department, assign tasks, view an employee's tasks, and delete an employee with their tasks.
 
 ## DBeaver
 
