@@ -1,0 +1,4 @@
+# Copy to db.properties and enter the password for your local PostgreSQL user.
+db.url=jdbc:postgresql://127.0.0.1:5434/company_db
+db.user=postgres
+db.password=change_me

@@ -1,0 +1,20 @@
+# Local PostgreSQL cluster and credentials
+/.pgdata/
+/db.properties
+/.pgpass-init
+!/*.docx
+
+# Build output
+/target/
+/bin/
+*.class
+
+# Local logs and Windows shortcuts
+*.log
+*.lnk
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
