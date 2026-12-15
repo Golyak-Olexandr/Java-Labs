@@ -2,7 +2,6 @@
 /.pgdata/
 /db.properties
 /.pgpass-init
-!/*.docx
 
 # Build output
 /target/
